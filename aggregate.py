@@ -85,7 +85,7 @@ plt.show()
 
 print(f"December had the highest revenue at ${peak_revenue:,.2f}, which was {percentage_above_average:.2f}% above the monthly average.")
 
-# EXERCISE 3: ORDER SIZE DISTRIBUTION
+# EXERCISE 3: 
 
 mean_revenue = df["revenue"].mean()
 median_revenue = df["revenue"].median()
@@ -138,7 +138,7 @@ print(f"{top_category['product_category']} generated the most revenue at ${top_c
 # Q1 uses Seaborn instead of Matplotlib.
 # Seaborn creates a clean-looking bar chart with less formatting code.
 
-# EXERCISE 6: MULTIPLE AGGREGATIONS
+# EXERCISE 6: 
 
 region_summary = df.groupby("region").agg(
     total_revenue=("revenue", "sum"),
